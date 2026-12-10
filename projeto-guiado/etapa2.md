@@ -1,8 +1,7 @@
 # Relatório — Etapa 2: Ingestão de Dados (ESP32 → PC → Edge Impulse)
 
-* **Integrantes:** <Seu Nome Completo> e <Nome do Colega>
-* **Bancada:** 06 (`sis-emb-2026-bancada-06`)
-* **Projeto Edge Impulse:** `1173950` / `movimento-bancada-6`
+* **Bancada:** 06 
+
 
 ---
 
